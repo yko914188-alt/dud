@@ -15,6 +15,13 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <!-- Noto Sans KR (SIL Open Font License 1.1 - 저작권 무료 오픈 폰트) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    />
     <style>
       :root {
         --bg-canvas: #f3f5ef;
@@ -61,16 +68,19 @@
         background-color: var(--bg-canvas);
         color: var(--text-primary);
         font-family:
-          "Pretendard Variable",
-          "Pretendard",
-          "Apple SD Gothic Neo",
           "Noto Sans KR",
+          "Apple SD Gothic Neo",
           "Malgun Gothic",
-          system-ui,
-          -apple-system,
+          "맑은 고딕",
+          "Nanum Gothic",
+          "나눔고딕",
           sans-serif;
         line-height: 1.5;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+        text-rendering: optimizeLegibility;
         -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
       }
 
       button,
@@ -107,8 +117,8 @@
       .brand-title {
         margin: 0;
         font-size: 1.375rem;
-        font-weight: 800;
-        letter-spacing: -0.025em;
+        font-weight: 700;
+        letter-spacing: -0.015em;
         color: var(--text-primary);
         white-space: nowrap;
         flex-shrink: 0;
@@ -239,8 +249,8 @@
 
       .hud-value {
         font-size: clamp(1.625rem, 2.5vw, 2.125rem);
-        font-weight: 800;
-        letter-spacing: -0.02em;
+        font-weight: 700;
+        letter-spacing: -0.015em;
         line-height: 1.15;
         font-variant-numeric: tabular-nums;
         color: var(--text-primary);
@@ -429,7 +439,7 @@
         left: 50%;
         transform: translate(-50%, 10px) scale(0.8);
         font-size: 1.375rem;
-        font-weight: 900;
+        font-weight: 700;
         color: #fef08a;
         text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
         opacity: 0;
@@ -482,7 +492,7 @@
       .result-heading {
         margin: 0;
         font-size: 1.0625rem;
-        font-weight: 800;
+        font-weight: 700;
         color: var(--text-primary);
       }
 
@@ -519,8 +529,8 @@
       .panel-title {
         margin: 0;
         font-size: 1.0625rem;
-        font-weight: 800;
-        letter-spacing: -0.015em;
+        font-weight: 700;
+        letter-spacing: -0.01em;
         color: var(--text-primary);
       }
 
@@ -670,7 +680,7 @@
 
       .rank-num {
         font-size: 0.9375rem;
-        font-weight: 800;
+        font-weight: 700;
         font-variant-numeric: tabular-nums;
         color: var(--text-secondary);
       }
@@ -698,7 +708,7 @@
 
       .rank-score {
         font-size: 1rem;
-        font-weight: 800;
+        font-weight: 700;
         font-variant-numeric: tabular-nums;
         color: var(--text-primary);
         white-space: nowrap;
